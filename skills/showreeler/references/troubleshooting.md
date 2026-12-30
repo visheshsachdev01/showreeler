@@ -3,7 +3,7 @@
 | What you see | What to do |
 |---|---|
 | Setup stops partway | Usually the connection. Run it again; it carries on from what is done |
-| Chromium can't start on Linux | Have the user run the `sudo` command setup printed |
+| Chromium can't start on Linux | On Debian or Ubuntu, have the user run the `sudo` command setup printed; elsewhere, have them install Chromium's libraries with their package manager |
 | Kokoro won't install | It needs Python 3.12 with `torch` 2.8. Let `setup.sh` use `uv`; don't use the system Python |
 | First voice run seems stuck | It is downloading models. Later runs take seconds |
 | Warnings from torch, `ctranslate2`, or duplicate `libav` classes | Harmless |

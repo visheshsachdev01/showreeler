@@ -26,7 +26,8 @@ It looks for emails, phone and card numbers, keys and likely names before filmin
 
 You need:
 
-- a Mac or Linux computer. It was built and tested on a Mac with Apple silicon. Linux should work but hasn't been tried. On Windows, use WSL, also untried.
+- a Mac or Linux computer. It was built on a Mac with Apple silicon and has also been run end to end on Fedora 45 (x86_64). Other Linux systems should work but haven't been tried. On Windows, use WSL, also untried.
+- on Linux, a C++ compiler and `make` (`sudo dnf install gcc-c++ make` on Fedora, `sudo apt install build-essential` on Debian and Ubuntu); setup checks and says so
 - [Claude Code](https://code.claude.com/docs), in the terminal or the Claude desktop app, with a paid Claude plan or API account
 - about 5 GB of free space and an internet connection for the first run
 
